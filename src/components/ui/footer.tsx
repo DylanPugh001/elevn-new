@@ -44,11 +44,11 @@ export function Footer() {
             <p className="text-sm text-muted-foreground">
               Subscribe to our newsletter for the latest updates.
             </p>
-            <form className="flex lg:flex-row-reverse gap-2" onSubmit={(e) => e.preventDefault()}>
+            <form className="flex flex-col sm:flex-row lg:flex-row-reverse gap-2" onSubmit={(e) => e.preventDefault()}>
               <Input
                 type="email"
                 placeholder="Enter your email"
-                className="max-w-[280px]"
+                className="w-full sm:max-w-[280px]"
               />
               <Button type="submit">Subscribe</Button>
             </form>

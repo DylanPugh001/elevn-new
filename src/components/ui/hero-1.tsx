@@ -84,14 +84,14 @@ export function BackgroundPaths({
         <FloatingPaths position={-1} />
       </div>
 
-      <div className="relative z-10 container mx-auto px-4 md:px-6 text-center">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 text-center">
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 2 }}
           className="max-w-4xl mx-auto"
         >
-          <h1 className="text-5xl sm:text-7xl md:text-8xl font-bold mb-8 tracking-tighter">
+          <h1 className="text-4xl xs:text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-6 md:mb-8 tracking-tighter px-2">
             {words.map((word, wordIndex) => (
               <span
                 key={wordIndex}
@@ -121,7 +121,7 @@ export function BackgroundPaths({
             ))}
           </h1>
 
-          <p className="text-lg md:text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+          <p className="text-base md:text-lg lg:text-xl text-gray-400 mb-6 md:mb-8 max-w-2xl mx-auto px-4">
             The agencies winning right now aren&apos;t working harder — they&apos;re automated. We build the systems that get you there.
           </p>
 

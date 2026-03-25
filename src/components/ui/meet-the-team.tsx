@@ -43,13 +43,13 @@ export function MeetTheTeam({
           </p>
         </div>
 
-        <div className="grid grid-cols-2 gap-6 md:gap-8 max-w-2xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-2xl mx-auto">
           {members.map((member, index) => (
             <div
               key={index}
               className="flex flex-col items-center text-center"
             >
-              <div className="relative w-48 h-48 md:w-56 md:h-56 mb-4 rounded-xl overflow-hidden bg-gradient-to-br from-red-900/30 to-red-600/10 border-2 border-red-600/30">
+              <div className="relative w-48 h-48 sm:w-56 sm:h-56 mb-4 rounded-xl overflow-hidden bg-gradient-to-br from-red-900/30 to-red-600/10 border-2 border-red-600/30">
                 <Image
                   src={member.image || ''}
                   alt={member.name}

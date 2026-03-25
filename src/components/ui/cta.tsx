@@ -28,11 +28,11 @@ function CTA() {
             />
             <div className="flex flex-col text-center bg-gradient-to-br from-red-700 via-red-600 to-red-800 rounded-md p-4 lg:p-14 gap-8 items-center">
               <div className="flex flex-col gap-2">
-                <h3 className="text-3xl md:text-5xl tracking-tighter max-w-xl font-regular text-white">
-                   Book a free strategy call and let's build your AI system.
+                <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl tracking-tighter max-w-xl font-regular text-white">
+                   Book a free strategy call and let&apos;s build your AI system.
                 </h3>
-                <p className="text-lg leading-relaxed tracking-tight text-white/80 max-w-xl">
-                  The future of your business isn't more headcount — it's smarter systems. Stop losing time to manual work and outdated processes. Let's build the AI infrastructure that runs your operations, so you can focus on growth.
+                <p className="text-base sm:text-lg leading-relaxed tracking-tight text-white/80 max-w-xl">
+                  The future of your business isn&apos;t more headcount — it&apos;s smarter systems. Stop losing time to manual work and outdated processes. Let&apos;s build the AI infrastructure that runs your operations, so you can focus on growth.
                 </p>
               </div>
               <div className="flex flex-row gap-4">
